@@ -21,7 +21,7 @@ O lançamento joga o trem para cima e chega a uma velocidade máxima de cerca de
   <figcaption>Foto: Universal Orlando Resort</figcaption>
 </figure>
 
-No mesmo parque está a [Jurassic World VelociCoaster](/blog/jurassic-world-velocicoaster-islands-of-adventure/), a outra montanha-russa da série "Você encararia?". Cada uma com o seu jeito de acelerar o coração.
+No mesmo parque está a [Jurassic World VelociCoaster](/blog/jurassic-world-velocicoaster-islands-of-adventure/), a outra montanha-russa da série "Você tem coragem?". Cada uma com o seu jeito de acelerar o coração.
 
 ## Antes de entrar
 
