@@ -1,10 +1,10 @@
 ---
-title: "VelociCoaster: 113 km/h, trava só no colo. Você encararia?"
-heading: "Jurassic World VelociCoaster: 113 km/h e trava só no colo. Você encararia?"
-description: "VelociCoaster no Islands of Adventure: lançamento a cerca de 113 km/h, trava só no colo, 130 cm e Express. Veja os fatos e se você encararia."
+title: "VelociCoaster: 113 km/h, trava só no colo. Você tem coragem?"
+heading: "Jurassic World VelociCoaster: 113 km/h e trava só no colo. Você tem coragem?"
+description: "VelociCoaster no Islands of Adventure: lançamento a cerca de 113 km/h, trava só no colo, 130 cm e Express. Veja os fatos e se você tem coragem."
 pubDate: 2026-11-27
 author: "Ellen Reis"
-tags: ["Orlando", "Universal", "Islands of Adventure", "Montanhas-russas", "Você encararia?"]
+tags: ["Orlando", "Universal", "Islands of Adventure", "Montanhas-russas", "Você tem coragem?"]
 heroImage: "/blog/velocicoaster/entrada-e-top-hat.jpg"
 heroAlt: "Entrada da Jurassic World VelociCoaster no Islands of Adventure, com o top hat da montanha-russa ao fundo"
 heroCredit: "Foto: Universal Orlando Resort"
@@ -47,7 +47,7 @@ No momento, a atração está **sem reforma anunciada**. Mesmo assim, vale confe
 - **Altura mínima:** 130 cm, com assento de teste na entrada
 - **Também:** armários padrão gratuitos, detector de metais e Universal Express
 
-E aí, **você encararia** a VelociCoaster?
+E aí, **você tem coragem** de encarar a VelociCoaster?
 
 ## Quer encaixar a VelociCoaster no roteiro?
 

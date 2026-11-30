@@ -1,10 +1,10 @@
 ---
-title: "Hulk Coaster: 108 km/h e 7 inversões. Você encararia?"
-heading: "The Incredible Hulk Coaster: 108 km/h e 7 inversões. Você encararia?"
-description: "The Incredible Hulk Coaster no Islands of Adventure: lançamento a 108 km/h, 7 inversões, 138 cm e Express. Veja os fatos e se você encararia."
+title: "Hulk Coaster: 108 km/h e 7 inversões. Você tem coragem?"
+heading: "The Incredible Hulk Coaster: 108 km/h e 7 inversões. Você tem coragem?"
+description: "The Incredible Hulk Coaster no Islands of Adventure: lançamento a 108 km/h, 7 inversões, 138 cm e Express. Veja os fatos e se você tem coragem."
 pubDate: 2026-11-27
 author: "Ellen Reis"
-tags: ["Orlando", "Universal", "Islands of Adventure", "Montanhas-russas", "Você encararia?"]
+tags: ["Orlando", "Universal", "Islands of Adventure", "Montanhas-russas", "Você tem coragem?"]
 heroImage: "/blog/hulk/estatua-hulk-tubo-lancamento.jpg"
 heroAlt: "Estátua do Hulk na entrada da The Incredible Hulk Coaster, no Islands of Adventure, com o tubo verde de lançamento ao fundo"
 heroCredit: "Foto: Universal Orlando Resort"
@@ -43,7 +43,7 @@ No momento, a atração está **sem reforma anunciada**. Mesmo assim, vale confe
 - **Altura mínima:** 138 cm, com assento de teste na entrada
 - **Também:** armários padrão gratuitos, detector de metais e Universal Express
 
-E aí, **você encararia** a Hulk Coaster?
+E aí, **você tem coragem** de encarar a Hulk Coaster?
 
 ## Quer encaixar a Hulk Coaster no roteiro?
 
